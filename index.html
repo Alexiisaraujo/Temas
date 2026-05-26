@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>50 Temas de Diseño Web — Colección Premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Bebas+Neue&family=Josefin+Sans:wght@100;300;400;600&family=DM+Serif+Display:ital@0;1&family=Space+Mono:wght@400;700&family=Cinzel:wght@400;700;900&family=Raleway:wght@100;300;400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --page-bg: #0a0a0f;
+    --text-main: #e8e8f0;
+    --accent: #c9a84c;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--page-bg);
+    color: var(--text-main);
+    font-family: 'Josefin Sans', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── HEADER ── */
+  .site-header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background: linear-gradient(180deg, #050508 0%, transparent 100%);
+    position: relative;
+  }
+  .site-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 800px 300px at 50% 0%, rgba(201,168,76,0.08), transparent);
+    pointer-events: none;
+  }
+  .site-header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    background: linear-gradient(135deg, #8a6a1a, #f0cc60, #c9a84c, #fff8dc, #b8960c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 12px;
+  }
+  .site-header p {
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.4em;
+    font-size: 0.75rem;
+    color: #888;
+    text-transform: uppercase;
+  }
+  .divider {
+    width: 120px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #c9a84c, transparent);
+    margin: 20px auto;
+  }
+
+  /* ── GRID ── */
+  .themes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+    padding: 20px 40px 80px;
+    max-width: 1800px;
+    margin: 0 auto;
+  }
+
+  /* ── CARD BASE ── */
+  .theme-card {
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.4s ease;
+    position: relative;
+  }
+  .theme-card:hover { transform: translateY(-8px) scale(1.01); }
+
+  .card-preview {
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 20px;
+  }
+
+  /* Central preview object */
+  .preview-object {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+    transition: transform 0.5s ease;
+    flex-shrink: 0;
+    margin-bottom: 16px;
+  }
+  .theme-card:hover .preview-object { transform: scale(1.12) rotate(5deg); }
+
+  .preview-title {
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 600;
+    z-index: 2;
+    margin-bottom: 6px;
+  }
+  .preview-btn {
+    font-size: 0.55rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    border: 1px solid currentColor;
+    padding: 5px 16px;
+    z-index: 2;
+    opacity: 0.7;
+  }
+
+  .card-footer {
+    padding: 14px 18px;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .card-name {
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #ccc;
+  }
+  .card-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    opacity: 0.4;
+  }
+
+  /* ═══════════════════════════════════════
+     50 THEMES
+  ═══════════════════════════════════════ */
+
+  /* 01 · VINO NEGRO */
+  .t01 .card-preview {
+    background: linear-gradient(135deg, #1a0008 0%, #3d0018 40%, #1a000a 100%);
+    box-shadow: inset 0 0 80px rgba(150,0,40,0.3);
+  }
+  .t01 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #8b1a3a, #3d0015, #0d0005);
+    box-shadow: 0 0 30px rgba(139,26,58,0.6), 0 0 60px rgba(139,26,58,0.2), inset 0 2px 4px rgba(255,100,120,0.15);
+  }
+  .t01 .preview-title { color: #c4607a; }
+  .t01 .preview-btn { color: #8b3050; border-color: #8b3050; }
+  .t01 .card-footer { background: #0e0005; }
+
+  /* 02 · PLATA OSCURA */
+  .t02 .card-preview {
+    background: linear-gradient(135deg, #0d0d0d 0%, #1e1e1e 50%, #0a0a0a 100%);
+  }
+  .t02 .preview-object {
+    background: conic-gradient(from 0deg, #999, #eee, #bbb, #fff, #aaa, #ddd, #999);
+    box-shadow: 0 0 25px rgba(200,200,200,0.3), inset 0 2px 4px rgba(255,255,255,0.4);
+  }
+  .t02 .preview-title { color: #c8c8c8; }
+  .t02 .preview-btn { color: #888; border-color: #555; }
+  .t02 .card-footer { background: #080808; }
+
+  /* 03 · ORO IMPERIAL */
+  .t03 .card-preview {
+    background: linear-gradient(135deg, #0c0800 0%, #1f1500 50%, #0c0900 100%);
+  }
+  .t03 .preview-object {
+    background: conic-gradient(from 45deg, #8a6a1a, #f0cc60, #c9a84c, #fff8a0, #b8960c, #e5c040, #8a6a1a);
+    box-shadow: 0 0 35px rgba(201,168,76,0.5), 0 0 70px rgba(201,168,76,0.15), inset 0 2px 6px rgba(255,255,150,0.3);
+  }
+  .t03 .preview-title { color: #c9a84c; }
+  .t03 .preview-btn { color: #a07828; border-color: #a07828; }
+  .t03 .card-footer { background: #080600; }
+
+  /* 04 · NEGRO PURO */
+  .t04 .card-preview {
+    background: #000;
+    border: 1px solid #1a1a1a;
+  }
+  .t04 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #2a2a2a, #000);
+    box-shadow: 0 0 0 1px #222, 0 0 30px rgba(255,255,255,0.04);
+  }
+  .t04 .preview-title { color: #333; }
+  .t04 .preview-btn { color: #222; border-color: #1a1a1a; }
+  .t04 .card-footer { background: #000; border-top: 1px solid #111; }
+
+  /* 05 · BLANCO BRILLANTE */
+  .t05 .card-preview {
+    background: linear-gradient(135deg, #f0f0f0 0%, #ffffff 50%, #e8e8e8 100%);
+  }
+  .t05 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #fff, #d0d0d0, #f0f0f0);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.15), 0 2px 8px rgba(0,0,0,0.1), inset 0 1px 2px rgba(255,255,255,0.8);
+  }
+  .t05 .preview-title { color: #444; }
+  .t05 .preview-btn { color: #888; border-color: #ccc; }
+  .t05 .card-footer { background: #e8e8e8; }
+
+  /* 06 · AZUL PROFUNDO */
+  .t06 .card-preview {
+    background: linear-gradient(135deg, #000814 0%, #001f4d 50%, #000c26 100%);
+  }
+  .t06 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #1a4a9f, #0033aa, #000c26);
+    box-shadow: 0 0 35px rgba(30,80,200,0.5), 0 0 70px rgba(30,80,200,0.15);
+  }
+  .t06 .preview-title { color: #4a80e8; }
+  .t06 .preview-btn { color: #1a4aaa; border-color: #1a4aaa; }
+  .t06 .card-footer { background: #000610; }
+
+  /* 07 · ESMERALDA */
+  .t07 .card-preview {
+    background: linear-gradient(135deg, #001208 0%, #003520 50%, #000e06 100%);
+  }
+  .t07 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #0a7a40, #005530, #001208);
+    box-shadow: 0 0 35px rgba(10,120,60,0.5), 0 0 70px rgba(10,120,60,0.15);
+  }
+  .t07 .preview-title { color: #20c070; }
+  .t07 .preview-btn { color: #0a7a40; border-color: #0a7a40; }
+  .t07 .card-footer { background: #000a04; }
+
+  /* 08 · COBRE ENVEJECIDO */
+  .t08 .card-preview {
+    background: linear-gradient(135deg, #0e0804 0%, #2a1a0a 50%, #0a0602 100%);
+  }
+  .t08 .preview-object {
+    background: conic-gradient(from 0deg, #6a3a18, #c07840, #8a5028, #d08848, #6a3a18);
+    box-shadow: 0 0 30px rgba(180,100,40,0.4), inset 0 2px 4px rgba(255,180,80,0.2);
+  }
+  .t08 .preview-title { color: #c07840; }
+  .t08 .preview-btn { color: #8a5028; border-color: #8a5028; }
+  .t08 .card-footer { background: #080502; }
+
+  /* 09 · PÚRPURA REAL */
+  .t09 .card-preview {
+    background: linear-gradient(135deg, #0c0018 0%, #2a0055 50%, #0a0010 100%);
+  }
+  .t09 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #6a00cc, #3a0088, #0c0018);
+    box-shadow: 0 0 35px rgba(100,0,200,0.5), 0 0 70px rgba(100,0,200,0.15);
+  }
+  .t09 .preview-title { color: #9a40e8; }
+  .t09 .preview-btn { color: #6a00cc; border-color: #6a00cc; }
+  .t09 .card-footer { background: #060010; }
+
+  /* 10 · TITANIO */
+  .t10 .card-preview {
+    background: linear-gradient(135deg, #12131a 0%, #1e2030 50%, #0e0f18 100%);
+  }
+  .t10 .preview-object {
+    background: conic-gradient(from 0deg, #3a3d50, #8a8da8, #5a5d78, #aab0c8, #3a3d50);
+    box-shadow: 0 0 25px rgba(130,140,180,0.3), inset 0 2px 4px rgba(200,210,255,0.2);
+  }
+  .t10 .preview-title { color: #8a8da8; }
+  .t10 .preview-btn { color: #5a5d78; border-color: #5a5d78; }
+  .t10 .card-footer { background: #0a0b12; }
+
+  /* 11 · ROJO CARMESÍ */
+  .t11 .card-preview {
+    background: linear-gradient(135deg, #120000 0%, #3a0000 50%, #0e0000 100%);
+  }
+  .t11 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #cc0000, #880000, #120000);
+    box-shadow: 0 0 35px rgba(200,0,0,0.5), 0 0 70px rgba(200,0,0,0.2);
+  }
+  .t11 .preview-title { color: #e83030; }
+  .t11 .preview-btn { color: #aa0000; border-color: #aa0000; }
+  .t11 .card-footer { background: #0a0000; }
+
+  /* 12 · MÁRMOL BLANCO */
+  .t12 .card-preview {
+    background: linear-gradient(135deg, #f5f0ea, #fffefa, #f0ebe2);
+    position: relative;
+  }
+  .t12 .card-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(62deg, transparent 0px, transparent 20px, rgba(180,165,145,0.08) 20px, rgba(180,165,145,0.08) 21px);
+  }
+  .t12 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #fff, #e8e0d4, #f5f0e8);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1), inset 0 1px 3px rgba(255,255,255,0.9);
+    border: 1px solid rgba(200,190,175,0.5);
+  }
+  .t12 .preview-title { color: #6a6058; }
+  .t12 .preview-btn { color: #a09888; border-color: #c0b8a8; }
+  .t12 .card-footer { background: #ece6dc; }
+
+  /* 13 · AURORA BOREALIS */
+  .t13 .card-preview {
+    background: linear-gradient(135deg, #040818 0%, #0a1530 50%, #050e22 100%);
+  }
+  .t13 .preview-object {
+    background: conic-gradient(from 0deg, #00c8a0, #00a8e0, #8040e0, #e040a0, #00c8a0);
+    box-shadow: 0 0 40px rgba(0,200,160,0.4), 0 0 80px rgba(120,60,220,0.2);
+    animation: auroraGlow 3s ease-in-out infinite alternate;
+  }
+  @keyframes auroraGlow {
+    from { box-shadow: 0 0 40px rgba(0,200,160,0.4), 0 0 80px rgba(120,60,220,0.2); }
+    to { box-shadow: 0 0 50px rgba(120,60,220,0.5), 0 0 100px rgba(0,160,220,0.3); }
+  }
+  .t13 .preview-title { color: #40e8c0; }
+  .t13 .preview-btn { color: #20a8d8; border-color: #20a8d8; }
+  .t13 .card-footer { background: #040810; }
+
+  /* 14 · ÁMBAR */
+  .t14 .card-preview {
+    background: linear-gradient(135deg, #150a00 0%, #3a1e00 50%, #100800 100%);
+  }
+  .t14 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #e8900a, #aa5500, #150a00);
+    box-shadow: 0 0 35px rgba(220,140,10,0.5), 0 0 70px rgba(220,140,10,0.15);
+  }
+  .t14 .preview-title { color: #e8a030; }
+  .t14 .preview-btn { color: #aa6500; border-color: #aa6500; }
+  .t14 .card-footer { background: #0e0600; }
+
+  /* 15 · HIELO ÁRTICO */
+  .t15 .card-preview {
+    background: linear-gradient(135deg, #e8f4ff 0%, #f0f8ff 50%, #d8eeff 100%);
+  }
+  .t15 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #fff, #c8e8ff, #e0f2ff);
+    box-shadow: 0 8px 32px rgba(120,180,255,0.2), inset 0 1px 3px rgba(255,255,255,0.9);
+    border: 1px solid rgba(180,220,255,0.6);
+  }
+  .t15 .preview-title { color: #4080c0; }
+  .t15 .preview-btn { color: #80b8e8; border-color: #a0c8f0; }
+  .t15 .card-footer { background: #d8ecfc; }
+
+  /* 16 · NEÓN CYBERPUNK */
+  .t16 .card-preview {
+    background: #050510;
+    position: relative;
+  }
+  .t16 .card-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,255,200,0.02) 2px, rgba(0,255,200,0.02) 4px);
+  }
+  .t16 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #00ffcc, #00aaff, #050510);
+    box-shadow: 0 0 20px #00ffcc, 0 0 40px #00aaff, 0 0 80px rgba(0,255,200,0.3);
+    animation: neonPulse 1.5s ease-in-out infinite alternate;
+  }
+  @keyframes neonPulse {
+    from { box-shadow: 0 0 20px #00ffcc, 0 0 40px #00aaff; }
+    to { box-shadow: 0 0 30px #ff00ff, 0 0 60px #00ffcc; }
+  }
+  .t16 .preview-title { color: #00ffcc; text-shadow: 0 0 8px #00ffcc; }
+  .t16 .preview-btn { color: #ff00ff; border-color: #ff00ff; text-shadow: 0 0 5px #ff00ff; }
+  .t16 .card-footer { background: #030308; border-top: 1px solid #00ffcc22; }
+
+  /* 17 · SAKURA */
+  .t17 .card-preview {
+    background: linear-gradient(135deg, #fff0f4 0%, #ffe0e8 50%, #fff5f8 100%);
+  }
+  .t17 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #ffccd8, #ff90a8, #ff6888);
+    box-shadow: 0 8px 30px rgba(255,120,160,0.25), inset 0 2px 4px rgba(255,255,255,0.6);
+  }
+  .t17 .preview-title { color: #cc4068; }
+  .t17 .preview-btn { color: #e87090; border-color: #f0a0b8; }
+  .t17 .card-footer { background: #fce8ef; }
+
+  /* 18 · OCÉANO PROFUNDO */
+  .t18 .card-preview {
+    background: linear-gradient(180deg, #001833 0%, #003060 40%, #001022 100%);
+  }
+  .t18 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #0080c0, #005090, #001022);
+    box-shadow: 0 0 35px rgba(0,120,200,0.4), 0 0 70px rgba(0,80,150,0.2);
+  }
+  .t18 .preview-title { color: #40a8e8; }
+  .t18 .preview-btn { color: #0070b8; border-color: #0070b8; }
+  .t18 .card-footer { background: #000c1a; }
+
+  /* 19 · CUERO OSCURO */
+  .t19 .card-preview {
+    background: linear-gradient(135deg, #1a0e08 0%, #3a2018 50%, #150c06 100%);
+  }
+  .t19 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #6a4020, #3a2010, #1a0e08);
+    box-shadow: 0 8px 30px rgba(80,40,10,0.4), inset 0 2px 4px rgba(180,120,60,0.15);
+    border: 2px solid #4a2a10;
+  }
+  .t19 .preview-title { color: #9a7048; }
+  .t19 .preview-btn { color: #6a4020; border-color: #5a3018; }
+  .t19 .card-footer { background: #100a04; }
+
+  /* 20 · JADE */
+  .t20 .card-preview {
+    background: linear-gradient(135deg, #041210 0%, #0c2e28 50%, #030e0c 100%);
+  }
+  .t20 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #1a8a70, #0a5a48, #041210);
+    box-shadow: 0 0 30px rgba(20,130,100,0.4), 0 0 60px rgba(20,130,100,0.15);
+  }
+  .t20 .preview-title { color: #30b890; }
+  .t20 .preview-btn { color: #1a8a70; border-color: #1a8a70; }
+  .t20 .card-footer { background: #020a08; }
+
+  /* 21 · DIAMANTE */
+  .t21 .card-preview {
+    background: linear-gradient(135deg, #f8feff 0%, #e8f8ff 50%, #f0faff 100%);
+  }
+  .t21 .preview-object {
+    background: conic-gradient(from 30deg, #b0e8ff, #ffffff, #80d0ff, #ffffff, #a0d8ff, #ffffff, #b0e8ff);
+    box-shadow: 0 0 30px rgba(150,220,255,0.5), inset 0 2px 8px rgba(255,255,255,0.9);
+    border: 1px solid rgba(180,230,255,0.8);
+  }
+  .t21 .preview-title { color: #2080b0; }
+  .t21 .preview-btn { color: #60b8e0; border-color: #80c8f0; }
+  .t21 .card-footer { background: #e0f4ff; }
+
+  /* 22 · VOLCÁN */
+  .t22 .card-preview {
+    background: linear-gradient(135deg, #100000 0%, #2a0a00 50%, #0c0000 100%);
+  }
+  .t22 .preview-object {
+    background: conic-gradient(from 0deg, #880000, #ff4400, #cc2200, #ff8800, #880000);
+    box-shadow: 0 0 35px rgba(255,80,0,0.5), 0 0 70px rgba(200,30,0,0.2);
+    animation: lavaGlow 2s ease-in-out infinite alternate;
+  }
+  @keyframes lavaGlow {
+    from { box-shadow: 0 0 35px rgba(255,80,0,0.5), 0 0 70px rgba(200,30,0,0.2); }
+    to { box-shadow: 0 0 50px rgba(255,160,0,0.6), 0 0 100px rgba(255,60,0,0.3); }
+  }
+  .t22 .preview-title { color: #ff6020; }
+  .t22 .preview-btn { color: #cc3000; border-color: #cc3000; }
+  .t22 .card-footer { background: #080000; }
+
+  /* 23 · ART DÉCO */
+  .t23 .card-preview {
+    background: linear-gradient(135deg, #1a1408 0%, #2e2410 50%, #151008 100%);
+    position: relative;
+  }
+  .t23 .card-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(201,168,76,0.04) 10px, rgba(201,168,76,0.04) 11px);
+  }
+  .t23 .preview-object {
+    background: conic-gradient(from 0deg, #c9a84c, #f0e080, #a87a20, #e8d060, #c9a84c);
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    width: 80px;
+    height: 80px;
+    border-radius: 0;
+    box-shadow: 0 0 30px rgba(201,168,76,0.4);
+  }
+  .t23 .preview-title { color: #c9a84c; font-family: 'Cinzel', serif; letter-spacing: 0.3em; }
+  .t23 .preview-btn { color: #8a6a1a; border-color: #8a6a1a; }
+  .t23 .card-footer { background: #0e0a04; }
+
+  /* 24 · MEDIANOCHE */
+  .t24 .card-preview {
+    background: linear-gradient(180deg, #000008 0%, #050520 50%, #000010 100%);
+  }
+  .t24 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #1a1a5a, #0a0a30, #000008);
+    box-shadow: 0 0 0 1px rgba(100,100,255,0.1), 0 0 30px rgba(80,80,200,0.15);
+  }
+  .t24 .preview-title { color: #4040a0; }
+  .t24 .preview-btn { color: #303090; border-color: #303090; }
+  .t24 .card-footer { background: #000006; }
+
+  /* 25 · LAVANDA */
+  .t25 .card-preview {
+    background: linear-gradient(135deg, #f0eeff 0%, #e0d8ff 50%, #ece4ff 100%);
+  }
+  .t25 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #c8b0ff, #a080e8, #c0a8ff);
+    box-shadow: 0 8px 30px rgba(160,120,240,0.25), inset 0 2px 4px rgba(255,255,255,0.5);
+  }
+  .t25 .preview-title { color: #7050b8; }
+  .t25 .preview-btn { color: #a080d8; border-color: #c0a0e8; }
+  .t25 .card-footer { background: #e8e0ff; }
+
+  /* 26 · NOCHE ÁRABE */
+  .t26 .card-preview {
+    background: linear-gradient(135deg, #080412 0%, #18083a 50%, #060210 100%);
+    position: relative;
+  }
+  .t26 .card-preview::before {
+    content: '✦ ✦ ✦ ✦ ✦ ✦';
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(201,168,76,0.15);
+    font-size: 10px;
+    letter-spacing: 12px;
+  }
+  .t26 .preview-object {
+    background: conic-gradient(from 0deg, #4a0090, #c9a84c, #600080, #e8c050, #4a0090);
+    box-shadow: 0 0 35px rgba(100,0,180,0.4), 0 0 70px rgba(201,168,76,0.2);
+  }
+  .t26 .preview-title { color: #c9a84c; font-family: 'Playfair Display', serif; font-style: italic; }
+  .t26 .preview-btn { color: #8040c0; border-color: #8040c0; }
+  .t26 .card-footer { background: #040210; }
+
+  /* 27 · MINT FRESCO */
+  .t27 .card-preview {
+    background: linear-gradient(135deg, #e8fff8 0%, #d0fff0 50%, #eafff8 100%);
+  }
+  .t27 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #a0ffe0, #40d8a8, #80f0c8);
+    box-shadow: 0 8px 30px rgba(60,200,150,0.2), inset 0 2px 4px rgba(255,255,255,0.6);
+  }
+  .t27 .preview-title { color: #20a870; }
+  .t27 .preview-btn { color: #40c890; border-color: #80e0b8; }
+  .t27 .card-footer { background: #d8fff0; }
+
+  /* 28 · GRAFITO */
+  .t28 .card-preview {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2e2e2e 50%, #141414 100%);
+  }
+  .t28 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #4a4a4a, #1a1a1a, #2e2e2e);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5), inset 0 1px 3px rgba(255,255,255,0.05);
+    border: 1px solid #333;
+  }
+  .t28 .preview-title { color: #606060; }
+  .t28 .preview-btn { color: #404040; border-color: #383838; }
+  .t28 .card-footer { background: #101010; }
+
+  /* 29 · CIELO ROSADO */
+  .t29 .card-preview {
+    background: linear-gradient(135deg, #fff0e8 0%, #ffe0d0 30%, #ffd8c8 50%, #ffe8e0 100%);
+  }
+  .t29 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #ffb8a0, #ff8868, #ffb090);
+    box-shadow: 0 8px 30px rgba(255,120,100,0.2), inset 0 2px 4px rgba(255,255,255,0.5);
+  }
+  .t29 .preview-title { color: #d06050; }
+  .t29 .preview-btn { color: #e09080; border-color: #f0b0a0; }
+  .t29 .card-footer { background: #ffe0d8; }
+
+  /* 30 · PLATINO */
+  .t30 .card-preview {
+    background: linear-gradient(135deg, #e8e8ee 0%, #f5f5f8 50%, #e0e0e8 100%);
+  }
+  .t30 .preview-object {
+    background: conic-gradient(from 0deg, #c0c0cc, #f8f8ff, #a8a8b8, #f0f0f8, #c0c0cc);
+    box-shadow: 0 8px 30px rgba(150,150,180,0.2), inset 0 2px 6px rgba(255,255,255,0.9);
+    border: 1px solid rgba(200,200,220,0.5);
+  }
+  .t30 .preview-title { color: #8080a0; }
+  .t30 .preview-btn { color: #a0a0c0; border-color: #c0c0d8; }
+  .t30 .card-footer { background: #d8d8e4; }
+
+  /* 31 · MADERA NOBLE */
+  .t31 .card-preview {
+    background: linear-gradient(135deg, #251008 0%, #402018 50%, #1e0c08 100%);
+    position: relative;
+  }
+  .t31 .card-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(95deg, transparent, transparent 18px, rgba(180,100,40,0.06) 18px, rgba(180,100,40,0.06) 19px);
+  }
+  .t31 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #8a5030, #5a3020, #251008);
+    box-shadow: 0 8px 30px rgba(100,50,20,0.4), inset 0 2px 4px rgba(200,130,70,0.15);
+    border: 2px solid #6a3820;
+  }
+  .t31 .preview-title { color: #c08050; }
+  .t31 .preview-btn { color: #8a5030; border-color: #7a4028; }
+  .t31 .card-footer { background: #150804; }
+
+  /* 32 · TOPACIO */
+  .t32 .card-preview {
+    background: linear-gradient(135deg, #0c1020 0%, #1a2040 50%, #080c18 100%);
+  }
+  .t32 .preview-object {
+    background: conic-gradient(from 0deg, #204080, #4080d0, #1a3870, #6090e0, #204080);
+    box-shadow: 0 0 30px rgba(60,120,220,0.4), inset 0 2px 4px rgba(150,200,255,0.2);
+  }
+  .t32 .preview-title { color: #6090d8; }
+  .t32 .preview-btn { color: #4070b8; border-color: #4070b8; }
+  .t32 .card-footer { background: #060810; }
+
+  /* 33 · GLACIAR */
+  .t33 .card-preview {
+    background: linear-gradient(135deg, #f0f8ff 0%, #e0f0ff 50%, #d8ecff 100%);
+  }
+  .t33 .preview-object {
+    background: conic-gradient(from 0deg, #a0d0f0, #e0f4ff, #80b8e0, #c8ecff, #a0d0f0);
+    box-shadow: 0 8px 30px rgba(100,180,240,0.2), inset 0 2px 6px rgba(255,255,255,0.9);
+    border: 1px solid rgba(160,210,255,0.6);
+  }
+  .t33 .preview-title { color: #4090c8; }
+  .t33 .preview-btn { color: #70b0d8; border-color: #a0ccea; }
+  .t33 .card-footer { background: #d0e8fc; }
+
+  /* 34 · SANGRE DE TORO */
+  .t34 .card-preview {
+    background: linear-gradient(135deg, #160008 0%, #350015 50%, #100006 100%);
+  }
+  .t34 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #900020, #5a0012, #160008);
+    box-shadow: 0 0 35px rgba(150,0,30,0.5), 0 0 70px rgba(150,0,30,0.15);
+  }
+  .t34 .preview-title { color: #c02840; }
+  .t34 .preview-btn { color: #900020; border-color: #900020; }
+  .t34 .card-footer { background: #0c0004; }
+
+  /* 35 · BRONCE ANTIGUO */
+  .t35 .card-preview {
+    background: linear-gradient(135deg, #0e100a 0%, #202418 50%, #0a0c08 100%);
+  }
+  .t35 .preview-object {
+    background: conic-gradient(from 0deg, #5a6030, #a0a840, #707838, #b8c048, #5a6030);
+    box-shadow: 0 0 25px rgba(160,168,60,0.3), inset 0 2px 4px rgba(220,230,80,0.15);
+  }
+  .t35 .preview-title { color: #a0a840; }
+  .t35 .preview-btn { color: #707830; border-color: #707830; }
+  .t35 .card-footer { background: #080a06; }
+
+  /* 36 · MIEL */
+  .t36 .card-preview {
+    background: linear-gradient(135deg, #fff8e0 0%, #fff0b8 50%, #fffadc 100%);
+  }
+  .t36 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #ffe060, #f0a800, #ffd030);
+    box-shadow: 0 8px 30px rgba(240,180,0,0.2), inset 0 2px 4px rgba(255,255,200,0.5);
+  }
+  .t36 .preview-title { color: #c08000; }
+  .t36 .preview-btn { color: #d09820; border-color: #e8c040; }
+  .t36 .card-footer { background: #ffedb0; }
+
+  /* 37 · COSMOS */
+  .t37 .card-preview {
+    background: radial-gradient(ellipse at 30% 40%, #120a30 0%, #050215 60%, #000008 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .t37 .card-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(1px 1px at 10% 20%, rgba(255,255,255,0.4) 0%, transparent 100%),
+      radial-gradient(1px 1px at 40% 70%, rgba(255,255,255,0.3) 0%, transparent 100%),
+      radial-gradient(1px 1px at 70% 10%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 85% 50%, rgba(255,255,255,0.3) 0%, transparent 100%),
+      radial-gradient(1px 1px at 20% 85%, rgba(255,255,255,0.4) 0%, transparent 100%);
+  }
+  .t37 .preview-object {
+    background: conic-gradient(from 0deg, #200060, #8040c0, #400080, #c060e8, #200060);
+    box-shadow: 0 0 40px rgba(130,60,200,0.5), 0 0 80px rgba(80,20,160,0.3);
+  }
+  .t37 .preview-title { color: #a060e8; }
+  .t37 .preview-btn { color: #7040c0; border-color: #7040c0; }
+  .t37 .card-footer { background: #03010c; }
+
+  /* 38 · CREMA BRULEE */
+  .t38 .card-preview {
+    background: linear-gradient(135deg, #faf6e8 0%, #f5efd4 50%, #faf8ec 100%);
+  }
+  .t38 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #f8e8b0, #e8c870, #f0d890);
+    box-shadow: 0 8px 30px rgba(220,190,80,0.2), inset 0 2px 4px rgba(255,255,200,0.5);
+    border: 1px solid rgba(220,190,100,0.3);
+  }
+  .t38 .preview-title { color: #a08040; }
+  .t38 .preview-btn { color: #c0a050; border-color: #d8c080; }
+  .t38 .card-footer { background: #f0e8d0; }
+
+  /* 39 · ACERO INOXIDABLE */
+  .t39 .card-preview {
+    background: linear-gradient(135deg, #1c1e22 0%, #2e3238 50%, #181a1e 100%);
+  }
+  .t39 .preview-object {
+    background: conic-gradient(from 0deg, #3a3e45, #6a6e78, #4a4e58, #7a7e88, #3a3e45);
+    box-shadow: 0 8px 30px rgba(50,55,65,0.5), inset 0 2px 4px rgba(200,210,220,0.2);
+  }
+  .t39 .preview-title { color: #7a7e88; }
+  .t39 .preview-btn { color: #5a5e68; border-color: #4a4e58; }
+  .t39 .card-footer { background: #141618; }
+
+  /* 40 · FUEGO Y HIELO */
+  .t40 .card-preview {
+    background: linear-gradient(135deg, #001020 0%, #180010 100%);
+  }
+  .t40 .preview-object {
+    background: conic-gradient(from 0deg, #0080ff, #00c8ff, #ff4000, #ff8000, #0080ff);
+    box-shadow: 0 0 30px rgba(0,150,255,0.4), 0 0 60px rgba(255,80,0,0.2);
+  }
+  .t40 .preview-title { color: #80c8ff; }
+  .t40 .preview-btn { color: #ff6020; border-color: #0080cc; }
+  .t40 .card-footer { background: #000810; }
+
+  /* 41 · TERCIOPELO AZUL */
+  .t41 .card-preview {
+    background: linear-gradient(135deg, #060c20 0%, #0e1840 50%, #060a18 100%);
+  }
+  .t41 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #2040a0, #102070, #060c20);
+    box-shadow: 0 0 30px rgba(30,60,160,0.4), inset 0 2px 4px rgba(100,140,255,0.15);
+  }
+  .t41 .preview-title { color: #4870d8; }
+  .t41 .preview-btn { color: #2848a8; border-color: #2848a8; }
+  .t41 .card-footer { background: #040810; }
+
+  /* 42 · ÓPALO */
+  .t42 .card-preview {
+    background: linear-gradient(135deg, #f8f0ff 0%, #f0f8ff 50%, #fff0f8 100%);
+  }
+  .t42 .preview-object {
+    background: conic-gradient(from 0deg, #f0d8ff, #d8f0ff, #ffe0f8, #d8fff0, #f0d8ff);
+    box-shadow: 0 8px 30px rgba(200,180,240,0.25), inset 0 2px 6px rgba(255,255,255,0.8);
+    border: 1px solid rgba(220,210,255,0.5);
+    animation: opalShift 4s ease-in-out infinite;
+  }
+  @keyframes opalShift {
+    0% { background: conic-gradient(from 0deg, #f0d8ff, #d8f0ff, #ffe0f8, #d8fff0, #f0d8ff); }
+    50% { background: conic-gradient(from 180deg, #d8fff0, #ffe0f8, #d8f0ff, #f0d8ff, #d8fff0); }
+    100% { background: conic-gradient(from 360deg, #f0d8ff, #d8f0ff, #ffe0f8, #d8fff0, #f0d8ff); }
+  }
+  .t42 .preview-title { color: #8070b0; }
+  .t42 .preview-btn { color: #b098d8; border-color: #d0c0f0; }
+  .t42 .card-footer { background: #f0e8ff; }
+
+  /* 43 · BOSQUE */
+  .t43 .card-preview {
+    background: linear-gradient(135deg, #080f08 0%, #142014 50%, #060c06 100%);
+  }
+  .t43 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #2a5a28, #183818, #080f08);
+    box-shadow: 0 0 25px rgba(40,90,40,0.4), 0 0 60px rgba(40,90,40,0.1);
+  }
+  .t43 .preview-title { color: #508850; }
+  .t43 .preview-btn { color: #305830; border-color: #305830; }
+  .t43 .card-footer { background: #050806; }
+
+  /* 44 · HOLOGRÁFICO */
+  .t44 .card-preview {
+    background: #0a0a12;
+  }
+  .t44 .preview-object {
+    background: conic-gradient(from 0deg, #ff0080, #ff8000, #00ff80, #0080ff, #8000ff, #ff0080);
+    box-shadow: 0 0 30px rgba(255,0,128,0.3), 0 0 60px rgba(0,128,255,0.2);
+    animation: holoSpin 4s linear infinite;
+  }
+  @keyframes holoSpin {
+    from { filter: hue-rotate(0deg) brightness(1.1); }
+    to { filter: hue-rotate(360deg) brightness(1.3); }
+  }
+  .t44 .preview-title { color: #ff40c0; }
+  .t44 .preview-btn { color: #40c0ff; border-color: #40c0ff; }
+  .t44 .card-footer { background: #06060e; }
+
+  /* 45 · CAFÉ MOCHA */
+  .t45 .card-preview {
+    background: linear-gradient(135deg, #1a0e06 0%, #362010 50%, #140c04 100%);
+  }
+  .t45 .preview-object {
+    background: radial-gradient(circle at 35% 35%, #7a4e28, #4a2e10, #1a0e06);
+    box-shadow: 0 8px 30px rgba(100,60,20,0.4), inset 0 2px 4px rgba(200,150,80,0.1);
+  }
+  .t45 .preview-title { color: #b08050; }
+  .t45 .preview-btn { color: #7a4e28; border-color: #7a4e28; }
+  .t45 .card-footer { background: #0e0804; }
+
+  /* 46 · ROSA GOLD */
+  .t46 .card-preview {
+    background: linear-gradient(135deg, #1a0e0c 0%, #3a2018 50%, #150c0a 100%);
+  }
+  .t46 .preview-object {
+    background: conic-gradient(from 0deg, #c07858, #f0b898, #d09070, #ffcaa8, #c07858);
+    box-shadow: 0 0 30px rgba(200,130,80,0.4), inset 0 2px 4px rgba(255,210,180,0.3);
+  }
+  .t46 .preview-title { color: #e0a080; }
+  .t46 .preview-btn { color: #c07858; border-color: #c07858; }
+  .t46 .card-footer { background: #0e0808; }
+
+  /* 47 · NEGRO BRILLANTE */
+  .t47 .card-preview {
+    background: #050505;
+    position: relative;
+  }
+  .t47 .card-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 60% 40% at 50% 30%, rgba(255,255,255,0.03) 0%, transparent 70%);
+  }
+  .t47 .preview-object {
+    background: radial-gradient(circle at 25% 25%, #333, #0a0a0a, #000);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.8), 0 4px 15px rgba(0,0,0,0.9), inset 0 1px 2px rgba(255,255,255,0.08);
+    border: 1px solid #1a1a1a;
+  }
+  .t47 .preview-title { color: #2a2a2a; }
+  .t47 .preview-btn { color: #181818; border-color: #141414; }
+  .t47 .card-footer { background: #020202; border-top: 1px solid #0e0e0e; }
+
+  /* 48 · TORMENTA */
+  .t48 .card-preview {
+    background: linear-gradient(135deg, #0a0e18 0%, #181e30 50%, #080c14 100%);
+  }
+  .t48 .preview-object {
+    background: conic-gradient(from 0deg, #202840, #405060, #283050, #506070, #202840);
+    box-shadow: 0 0 25px rgba(50,70,110,0.4), inset 0 2px 4px rgba(150,180,220,0.1);
+    animation: stormFlash 3s ease-in-out infinite;
+  }
+  @keyframes stormFlash {
+    0%, 90%, 100% { box-shadow: 0 0 25px rgba(50,70,110,0.4); }
+    95% { box-shadow: 0 0 50px rgba(180,220,255,0.6), 0 0 100px rgba(100,150,220,0.3); }
+  }
+  .t48 .preview-title { color: #6080b0; }
+  .t48 .preview-btn { color: #405878; border-color: #405878; }
+  .t48 .card-footer { background: #060810; }
+
+  /* 49 · ARENA DORADA */
+  .t49 .card-preview {
+    background: linear-gradient(135deg, #f5e8c8 0%, #eedab0 50%, #f8ecd4 100%);
+    position: relative;
+  }
+  .t49 .card-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    opacity: 0.5;
+  }
+  .t49 .preview-object {
+    background: radial-gradient(circle at 30% 30%, #f0d080, #c8a040, #e0c060);
+    box-shadow: 0 8px 30px rgba(200,160,40,0.2), inset 0 2px 4px rgba(255,240,180,0.4);
+  }
+  .t49 .preview-title { color: #907030; }
+  .t49 .preview-btn { color: #b09040; border-color: #d0b860; }
+  .t49 .card-footer { background: #eed8a8; }
+
+  /* 50 · ULTRA NEGRO ORO */
+  .t50 .card-preview {
+    background: #000;
+    border: 1px solid #c9a84c;
+    position: relative;
+  }
+  .t50 .card-preview::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(201,168,76,0.06) 0%, transparent 70%);
+  }
+  .t50 .card-preview::after {
+    content: '';
+    position: absolute;
+    top: 8px; right: 8px; bottom: 8px; left: 8px;
+    border: 1px solid rgba(201,168,76,0.15);
+    pointer-events: none;
+  }
+  .t50 .preview-object {
+    background: conic-gradient(from 45deg, #8a6a1a, #f0cc60, #c9a84c, #fff8a0, #b8960c, #e5c040, #8a6a1a);
+    box-shadow: 0 0 40px rgba(201,168,76,0.6), 0 0 80px rgba(201,168,76,0.2), 0 0 120px rgba(201,168,76,0.08);
+    animation: goldPulse 2s ease-in-out infinite alternate;
+    border: 2px solid rgba(201,168,76,0.5);
+  }
+  @keyframes goldPulse {
+    from { box-shadow: 0 0 40px rgba(201,168,76,0.6), 0 0 80px rgba(201,168,76,0.2); }
+    to { box-shadow: 0 0 60px rgba(201,168,76,0.8), 0 0 120px rgba(201,168,76,0.3); }
+  }
+  .t50 .preview-title { color: #c9a84c; font-family: 'Cinzel', serif; letter-spacing: 0.4em; text-shadow: 0 0 10px rgba(201,168,76,0.5); }
+  .t50 .preview-btn { color: #c9a84c; border-color: rgba(201,168,76,0.4); }
+  .t50 .card-footer { background: #000; border-top: 1px solid rgba(201,168,76,0.2); }
+
+  /* ── HOVER SHADOW EXTRAS ── */
+  .t01:hover { box-shadow: 0 20px 60px rgba(139,26,58,0.3); }
+  .t03:hover { box-shadow: 0 20px 60px rgba(201,168,76,0.3); }
+  .t06:hover { box-shadow: 0 20px 60px rgba(30,80,200,0.3); }
+  .t09:hover { box-shadow: 0 20px 60px rgba(100,0,200,0.3); }
+  .t16:hover { box-shadow: 0 20px 60px rgba(0,255,200,0.25); }
+  .t22:hover { box-shadow: 0 20px 60px rgba(255,80,0,0.3); }
+  .t50:hover { box-shadow: 0 20px 60px rgba(201,168,76,0.4); }
+
+  /* ── BOTTOM ── */
+  .site-footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #1a1a1a;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    color: #333;
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <h1>50 TEMAS PREMIUM</h1>
+  <div class="divider"></div>
+  <p>Colección de Apariencias para Páginas Web · Selecciona tu estilo</p>
+</header>
+
+<div class="themes-grid">
+
+  <!-- 01 -->
+  <div class="theme-card t01">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Vino Negro</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Vino Negro</span>
+      <span class="card-num">01</span>
+    </div>
+  </div>
+
+  <!-- 02 -->
+  <div class="theme-card t02">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Plata Oscura</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Plata Oscura</span>
+      <span class="card-num">02</span>
+    </div>
+  </div>
+
+  <!-- 03 -->
+  <div class="theme-card t03">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Oro Imperial</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Oro Imperial</span>
+      <span class="card-num">03</span>
+    </div>
+  </div>
+
+  <!-- 04 -->
+  <div class="theme-card t04">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Negro Puro</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Negro Puro</span>
+      <span class="card-num">04</span>
+    </div>
+  </div>
+
+  <!-- 05 -->
+  <div class="theme-card t05">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title" style="color:#444">Blanco Brillante</div>
+      <div class="preview-btn" style="color:#888;border-color:#ccc">EXPLORAR</div>
+    </div>
+    <div class="card-footer" style="background:#e8e8e8">
+      <span class="card-name" style="color:#555">Blanco Brillante</span>
+      <span class="card-num" style="color:#999">05</span>
+    </div>
+  </div>
+
+  <!-- 06 -->
+  <div class="theme-card t06">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Azul Profundo</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Azul Profundo</span>
+      <span class="card-num">06</span>
+    </div>
+  </div>
+
+  <!-- 07 -->
+  <div class="theme-card t07">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Esmeralda</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Esmeralda</span>
+      <span class="card-num">07</span>
+    </div>
+  </div>
+
+  <!-- 08 -->
+  <div class="theme-card t08">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Cobre Envejecido</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Cobre Envejecido</span>
+      <span class="card-num">08</span>
+    </div>
+  </div>
+
+  <!-- 09 -->
+  <div class="theme-card t09">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Púrpura Real</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Púrpura Real</span>
+      <span class="card-num">09</span>
+    </div>
+  </div>
+
+  <!-- 10 -->
+  <div class="theme-card t10">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Titanio</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Titanio</span>
+      <span class="card-num">10</span>
+    </div>
+  </div>
+
+  <!-- 11 -->
+  <div class="theme-card t11">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Rojo Carmesí</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Rojo Carmesí</span>
+      <span class="card-num">11</span>
+    </div>
+  </div>
+
+  <!-- 12 -->
+  <div class="theme-card t12">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Mármol Blanco</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Mármol Blanco</span>
+      <span class="card-num">12</span>
+    </div>
+  </div>
+
+  <!-- 13 -->
+  <div class="theme-card t13">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Aurora Borealis</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Aurora Borealis</span>
+      <span class="card-num">13</span>
+    </div>
+  </div>
+
+  <!-- 14 -->
+  <div class="theme-card t14">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Ámbar</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Ámbar</span>
+      <span class="card-num">14</span>
+    </div>
+  </div>
+
+  <!-- 15 -->
+  <div class="theme-card t15">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Hielo Ártico</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Hielo Ártico</span>
+      <span class="card-num">15</span>
+    </div>
+  </div>
+
+  <!-- 16 -->
+  <div class="theme-card t16">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Neón Cyberpunk</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Neón Cyberpunk</span>
+      <span class="card-num">16</span>
+    </div>
+  </div>
+
+  <!-- 17 -->
+  <div class="theme-card t17">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Sakura</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Sakura</span>
+      <span class="card-num">17</span>
+    </div>
+  </div>
+
+  <!-- 18 -->
+  <div class="theme-card t18">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Océano Profundo</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Océano Profundo</span>
+      <span class="card-num">18</span>
+    </div>
+  </div>
+
+  <!-- 19 -->
+  <div class="theme-card t19">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Cuero Oscuro</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Cuero Oscuro</span>
+      <span class="card-num">19</span>
+    </div>
+  </div>
+
+  <!-- 20 -->
+  <div class="theme-card t20">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Jade</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Jade</span>
+      <span class="card-num">20</span>
+    </div>
+  </div>
+
+  <!-- 21 -->
+  <div class="theme-card t21">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Diamante</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Diamante</span>
+      <span class="card-num">21</span>
+    </div>
+  </div>
+
+  <!-- 22 -->
+  <div class="theme-card t22">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Volcán</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Volcán</span>
+      <span class="card-num">22</span>
+    </div>
+  </div>
+
+  <!-- 23 -->
+  <div class="theme-card t23">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Art Déco</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Art Déco</span>
+      <span class="card-num">23</span>
+    </div>
+  </div>
+
+  <!-- 24 -->
+  <div class="theme-card t24">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Medianoche</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Medianoche</span>
+      <span class="card-num">24</span>
+    </div>
+  </div>
+
+  <!-- 25 -->
+  <div class="theme-card t25">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Lavanda</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Lavanda</span>
+      <span class="card-num">25</span>
+    </div>
+  </div>
+
+  <!-- 26 -->
+  <div class="theme-card t26">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Noche Árabe</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Noche Árabe</span>
+      <span class="card-num">26</span>
+    </div>
+  </div>
+
+  <!-- 27 -->
+  <div class="theme-card t27">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Mint Fresco</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Mint Fresco</span>
+      <span class="card-num">27</span>
+    </div>
+  </div>
+
+  <!-- 28 -->
+  <div class="theme-card t28">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Grafito</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Grafito</span>
+      <span class="card-num">28</span>
+    </div>
+  </div>
+
+  <!-- 29 -->
+  <div class="theme-card t29">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Cielo Rosado</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Cielo Rosado</span>
+      <span class="card-num">29</span>
+    </div>
+  </div>
+
+  <!-- 30 -->
+  <div class="theme-card t30">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Platino</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Platino</span>
+      <span class="card-num">30</span>
+    </div>
+  </div>
+
+  <!-- 31 -->
+  <div class="theme-card t31">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Madera Noble</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Madera Noble</span>
+      <span class="card-num">31</span>
+    </div>
+  </div>
+
+  <!-- 32 -->
+  <div class="theme-card t32">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Topacio</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Topacio</span>
+      <span class="card-num">32</span>
+    </div>
+  </div>
+
+  <!-- 33 -->
+  <div class="theme-card t33">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Glaciar</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Glaciar</span>
+      <span class="card-num">33</span>
+    </div>
+  </div>
+
+  <!-- 34 -->
+  <div class="theme-card t34">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Sangre de Toro</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Sangre de Toro</span>
+      <span class="card-num">34</span>
+    </div>
+  </div>
+
+  <!-- 35 -->
+  <div class="theme-card t35">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Bronce Antiguo</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Bronce Antiguo</span>
+      <span class="card-num">35</span>
+    </div>
+  </div>
+
+  <!-- 36 -->
+  <div class="theme-card t36">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Miel</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Miel</span>
+      <span class="card-num">36</span>
+    </div>
+  </div>
+
+  <!-- 37 -->
+  <div class="theme-card t37">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Cosmos</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Cosmos</span>
+      <span class="card-num">37</span>
+    </div>
+  </div>
+
+  <!-- 38 -->
+  <div class="theme-card t38">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Crème Brûlée</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Crème Brûlée</span>
+      <span class="card-num">38</span>
+    </div>
+  </div>
+
+  <!-- 39 -->
+  <div class="theme-card t39">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Acero Inoxidable</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Acero Inoxidable</span>
+      <span class="card-num">39</span>
+    </div>
+  </div>
+
+  <!-- 40 -->
+  <div class="theme-card t40">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Fuego y Hielo</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Fuego y Hielo</span>
+      <span class="card-num">40</span>
+    </div>
+  </div>
+
+  <!-- 41 -->
+  <div class="theme-card t41">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Terciopelo Azul</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Terciopelo Azul</span>
+      <span class="card-num">41</span>
+    </div>
+  </div>
+
+  <!-- 42 -->
+  <div class="theme-card t42">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Ópalo</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Ópalo</span>
+      <span class="card-num">42</span>
+    </div>
+  </div>
+
+  <!-- 43 -->
+  <div class="theme-card t43">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Bosque</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Bosque</span>
+      <span class="card-num">43</span>
+    </div>
+  </div>
+
+  <!-- 44 -->
+  <div class="theme-card t44">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Holográfico</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Holográfico</span>
+      <span class="card-num">44</span>
+    </div>
+  </div>
+
+  <!-- 45 -->
+  <div class="theme-card t45">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Café Mocha</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Café Mocha</span>
+      <span class="card-num">45</span>
+    </div>
+  </div>
+
+  <!-- 46 -->
+  <div class="theme-card t46">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Rosa Gold</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Rosa Gold</span>
+      <span class="card-num">46</span>
+    </div>
+  </div>
+
+  <!-- 47 -->
+  <div class="theme-card t47">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Negro Brillante</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Negro Brillante</span>
+      <span class="card-num">47</span>
+    </div>
+  </div>
+
+  <!-- 48 -->
+  <div class="theme-card t48">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Tormenta</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Tormenta</span>
+      <span class="card-num">48</span>
+    </div>
+  </div>
+
+  <!-- 49 -->
+  <div class="theme-card t49">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Arena Dorada</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Arena Dorada</span>
+      <span class="card-num">49</span>
+    </div>
+  </div>
+
+  <!-- 50 -->
+  <div class="theme-card t50">
+    <div class="card-preview">
+      <div class="preview-object"></div>
+      <div class="preview-title">Ultra Negro Oro</div>
+      <div class="preview-btn">EXPLORAR</div>
+    </div>
+    <div class="card-footer">
+      <span class="card-name">Ultra Negro · Oro</span>
+      <span class="card-num">50</span>
+    </div>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  COLECCIÓN DE 50 TEMAS · MODELO DE REFERENCIA VISUAL
+</footer>
+
+</body>
+</html>
